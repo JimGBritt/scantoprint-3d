@@ -6,6 +6,29 @@ Turn a real object into a 3D-printable project: scan it with your iPhone, and op
 
 > **Status:** in development. Not yet available on TestFlight or the App Store.
 
+## See it
+
+<p align="center"><img src="images/preview-3d.gif" width="300" alt="A scanned figure turning in the iPhone 3D preview"></p>
+
+**On the iPhone:** your scans, the result screen, and sending to the Mac.
+
+<p align="center">
+<img src="images/iphone-home.png" width="240" alt="Home screen with New Scan, Filament library and saved scans">
+<img src="images/iphone-prepare.png" width="240" alt="Result screen with sharing, multi-color and Prepare photos for Mac">
+<img src="images/iphone-send.png" width="240" alt="Sending photos to the Mac over Wi-Fi">
+</p>
+
+**On the Mac:** waiting for the iPhone, then receiving.
+
+<p align="center">
+<img src="images/mac-ready.png" width="410" alt="Mac app ready for the iPhone">
+<img src="images/mac-receiving.png" width="410" alt="Mac app receiving photos from the iPhone">
+</p>
+
+**In Bambu Studio:** the finished model, ready to slice.
+
+<p align="center"><img src="images/bambu-studio.png" width="830" alt="The scanned figure on the build plate in Bambu Studio"></p>
+
 ## How it works
 
 1. **Scan** the object with your iPhone. On-screen steps guide you around it.
@@ -48,17 +71,36 @@ Turn a real object into a 3D-printable project: scan it with your iPhone, and op
 3. The first time, click **Allow** on the Mac.
 4. The Mac builds the model and opens it in Bambu Studio. Finished files are in `Downloads/ScanToPrint`.
 
+## ⚠️ Before you scan: what can go wrong
+
+The app builds models from photos. If a surface gives the camera nothing to lock onto, the model will be wrong, and no setting can fully repair it.
+
+| Object | What you may see | What helps |
+|---|---|---|
+| **Glossy or shiny** (glazed ceramic, polished metal, gloss paint) | Holes, tunnels through walls, dents, lumps | A temporary matte coating such as scanning spray; soft, indirect light |
+| **White or one plain color** | The same holes and missing patches | Add temporary texture: small bits of tape or removable dots |
+| **Transparent** (glass, clear plastic) | Large parts missing or badly distorted | Coat it completely, or choose another object |
+| **Very thin parts** (wires, antennae, blades, thin handles) | Parts missing, broken off or thickened | Check them in your slicer; they may not print |
+| **The underside** | A rough or guessed shape. The app flattens the bottom, which can leave a ragged edge at the base | Flip the object for a second pass when the app offers it |
+| **Deep hollows and tight gaps** | Filled in or lumpy | Add a higher pass that looks down into them |
+
+Shiny or smooth objects often can't be flipped, because the scanner can't match the two sides.
+
+**Always inspect the model in your slicer, from every side, before you print.** A model can slice without errors and still have holes or shapes the real object doesn't.
+
 ## Tips for a good scan
 
-- **Matte, textured objects work best.**
-- **Shiny, white or plain objects are hard.** They can come out with dents or holes. A temporary matte coating (such as scanning spray) or small bits of tape for texture can help.
-- Use soft, even light and a plain surface the object stands out from.
-- Always look over the model in your slicer before printing.
+- Matte, textured objects work best.
+- Use soft, even light and avoid glare and hard shadows.
+- Put the object on a plain surface it stands out from, and don't move it during a pass.
+- Walk slowly, and make more than one pass at different heights.
 
 ## Privacy
 
 Models are built on your own devices. Photos sent to your Mac go directly over your local network, encrypted. The app has no account and no server of its own.
 
 ---
+
+The figure shown is a collectible used as a test object. Halo and Master Chief are trademarks of Microsoft; this app is not affiliated with Microsoft or Bambu Lab.
 
 © Jim Britt. All rights reserved. This page describes the app; the source code isn't published.
