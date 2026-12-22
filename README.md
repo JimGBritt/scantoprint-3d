@@ -6,28 +6,63 @@ Turn a real object into a 3D-printable project: scan it with your iPhone, and op
 
 > **Status:** in development. Not yet available on TestFlight or the App Store.
 
-## See it
-
-<p align="center"><img src="images/preview-3d.gif" width="300" alt="A scanned figure turning in the iPhone 3D preview"></p>
-
-**On the iPhone:** your scans, the result screen, and sending to the Mac.
+## See it, step by step
 
 <p align="center">
-<img src="images/iphone-home.png" width="240" alt="Home screen with New Scan, Filament library and saved scans">
-<img src="images/iphone-prepare.png" width="240" alt="Result screen with sharing, multi-color and Prepare photos for Mac">
-<img src="images/iphone-send.png" width="240" alt="Sending photos to the Mac over Wi-Fi">
+<img src="images/preview-3d.gif" width="300" alt="A scanned figure turning in the iPhone 3D preview"><br>
+<b>The scanned model on the iPhone.</b> Turn it around in the 3D preview to check every side.
 </p>
 
-**On the Mac:** waiting for the iPhone, then receiving.
+### On the iPhone
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<img src="images/iphone-home.png" width="240" alt="Home screen with New Scan, Filament library and saved scans"><br>
+<b>1. Start</b><br>
+Tap <b>New Scan</b>, or open a saved one.
+</td>
+<td align="center" valign="top" width="33%">
+<img src="images/iphone-prepare.png" width="240" alt="Result screen with sharing, multi-color and Prepare photos for Mac"><br>
+<b>2. Review and prepare</b><br>
+Share the model, pick colors, or tap <b>Prepare photos for Mac</b>.
+</td>
+<td align="center" valign="top" width="33%">
+<img src="images/iphone-send.png" width="240" alt="Sending photos to the Mac over Wi-Fi"><br>
+<b>3. Send</b><br>
+The photos travel to your Mac over Wi-Fi.
+</td>
+</tr>
+</table>
+
+### On the Mac
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<img src="images/mac-ready.png" width="270" alt="Mac app ready for the iPhone"><br>
+<b>4. Ready</b><br>
+The Mac app waits for your iPhone.
+</td>
+<td align="center" valign="top" width="33%">
+<img src="images/mac-receiving.png" width="270" alt="Mac app receiving photos from the iPhone"><br>
+<b>5. Receiving</b><br>
+A percentage shows how much has arrived.
+</td>
+<td align="center" valign="top" width="33%">
+<img src="images/mac-building.png" width="270" alt="Mac app building the 3D model at full detail"><br>
+<b>6. Building</b><br>
+The Mac builds the detailed model. No clicks needed.
+</td>
+</tr>
+</table>
+
+### In Bambu Studio
 
 <p align="center">
-<img src="images/mac-ready.png" width="410" alt="Mac app ready for the iPhone">
-<img src="images/mac-receiving.png" width="410" alt="Mac app receiving photos from the iPhone">
+<img src="images/bambu-studio.png" width="830" alt="The scanned figure on the build plate in Bambu Studio"><br>
+<b>7. Ready to slice.</b> The finished model opens on the build plate with printer settings in place.
 </p>
-
-**In Bambu Studio:** the finished model, ready to slice.
-
-<p align="center"><img src="images/bambu-studio.png" width="830" alt="The scanned figure on the build plate in Bambu Studio"></p>
 
 ## How it works
 
